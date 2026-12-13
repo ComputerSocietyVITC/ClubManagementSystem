@@ -1,0 +1,33 @@
+line-length = 119
+target-version = "py313"
+src = ["src"]
+
+[lint]
+select = ["ALL"]
+ignore = [
+    # Missing docstrings.
+    "D100",
+    "D104",
+    "D105",
+    "D106",
+    "D107",
+    # Docstring whitespace.
+    "D203",
+    "D213",
+    # Docstring punctuation.
+    "D415",
+    # Docstring quotes.
+    "D301",
+    # Builtins.
+    "A",
+    # Print statements.
+    "T20",
+    # TODOs.
+    "TD002",
+    "TD003",
+    "FIX",
+    # Function defs.
+    "PLR0913",
+    # Copyright headers.
+    "CPY001",
+]
